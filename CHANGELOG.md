@@ -5,6 +5,31 @@ All notable changes to **argocd-cluster-registrar** are documented in this file.
 The format is based on [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.6.3] - 2026-12-03
+
+Maintenance only. No flag, metric, label, annotation or chart value moves, and
+the reconcile and collection logic is untouched.
+
+### Dependencies
+
+- `k8s.io/api`, `k8s.io/apimachinery` and `k8s.io/client-go` 0.37.2 -> 0.37.3.
+- `sigs.k8s.io/controller-runtime` 0.25.2 -> 0.25.3.
+
+### Build
+
+- `sigstore/cosign-installer` 4.1.2 -> 4.1.4 (installs cosign 3.1.5; same
+  major, so the signature format does not change).
+- `anchore/sbom-action/download-syft` 0.24.3 -> 0.24.4.
+- `securego/gosec` moves to a newer pinned commit.
+
+### Fixed
+
+- **The chart sat at 0.6.1 after 0.6.2 was tagged.** The 0.6.2 release commit
+  only touched `CHANGELOG.md`, so `Chart.yaml` stayed behind the latest tag and
+  the chart-version guard failed every pull request opened afterwards. Published
+  charts were unaffected, because the release workflow sets the version at
+  package time. `Chart.yaml` now moves straight to 0.6.3.
+
 ## [0.6.2] - 2026-11-06
 
 ### Fixed
