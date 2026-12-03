@@ -5,6 +5,20 @@ All notable changes to **argocd-cluster-registrar** are documented in this file.
 The format is based on [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.6.3] - 2026-12-03
+
+Maintenance only. Dependency bumps; no flag, metric, label, annotation or chart
+value moves.
+
+### Build
+
+- **Kubernetes client libraries move to 0.37.3**, from 0.37.2, and
+  `controller-runtime` to 0.25.3, from 0.25.2 (#77).
+- **`anchore/sbom-action`** moves to 0.24.4, from 0.24.3 (#76).
+- **`sigstore/cosign-installer`** moves to 4.1.4, from 4.1.2 (#75).
+- **The gosec action pin** moves to a newer upstream commit, still past its
+  `v2.29.0` tag (#73).
+
 ## [0.6.2] - 2026-11-06
 
 ### Fixed
