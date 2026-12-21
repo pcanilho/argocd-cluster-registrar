@@ -5,6 +5,19 @@ All notable changes to **argocd-cluster-registrar** are documented in this file.
 The format is based on [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.6.4] - 2026-12-21
+
+Maintenance only. Dependency bumps; no flag, metric, label, annotation or chart
+value moves.
+
+### Build
+
+- **Kubernetes client libraries move to 0.37.4**, from 0.37.3. This pulls in
+  `golang.org/x/net` 0.62.0 and `golang.org/x/text` 0.43.0, which upstream
+  bumped for a CVE fix (#81).
+- **The gosec action pin** moves to a newer upstream commit, still past its
+  `v2.29.0` tag (#82).
+
 ## [0.6.3] - 2026-12-03
 
 Maintenance only. Dependency bumps; no flag, metric, label, annotation or chart
